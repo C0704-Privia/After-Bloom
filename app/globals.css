@@ -1536,3 +1536,5 @@ html { scroll-padding-top: 164px; }
 /* Visual guideline v1.4: readable body copy and quiet supporting colors. */
 .about-grid p, .article-body p, .product-description { color: var(--foreground); }
 .brand-artwork { overflow: hidden; }
+
+.footer-contact { margin-top:20px; font-style:normal; overflow-wrap:anywhere; }
