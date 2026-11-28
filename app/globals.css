@@ -1555,3 +1555,12 @@ html { scroll-padding-top: 164px; }
 .address-options button { display:block; width:100%; min-height:44px; padding:10px 12px; border:0; text-align:left; color:var(--brand); background:transparent; cursor:pointer; font:inherit; }
 .address-options button:hover,.address-options button.active { background:var(--brand-soft); }
 .address-empty { padding:12px; font-size:13px; }
+
+.order-draft { grid-column:1 / -1; padding:clamp(20px,4vw,40px); border:1px solid var(--line); background:var(--background); }
+.order-draft h2 { margin-bottom:16px; }
+.order-draft>p { margin:14px 0; }
+.order-draft label { display:block; margin:20px 0 8px; }
+.order-draft textarea { display:block; width:100%; padding:16px; border:1px solid var(--line); background:var(--panel); color:var(--foreground); font:inherit; font-size:14px; line-height:1.7; resize:vertical; }
+.order-draft-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
+.order-error { margin-top:12px; color:#9b3026; }
+@media(max-width:600px) { .order-draft-actions .button { width:100%; } }
