@@ -1564,3 +1564,6 @@ html { scroll-padding-top: 164px; }
 .order-draft-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
 .order-error { margin-top:12px; color:#9b3026; }
 @media(max-width:600px) { .order-draft-actions .button { width:100%; } }
+
+/* Manrope brand typography, shared desktop/mobile. */
+.brand-live-tagline { font-family:var(--font-manrope),sans-serif; font-weight:400; }
