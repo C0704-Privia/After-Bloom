@@ -18,10 +18,10 @@ export const products: Product[] = [
     "notes": "Nền vị thanh nhẹ, chua dịu, khép lại bằng dư vị nhẹ nhàng, dễ chịu.",
     "description": "Một khoảng riêng để chậm lại cùng hương Arabica từ cao nguyên Cầu Đất, Việt Nam. Thanh nhẹ và tinh tế, dành cho phút tĩnh tại để những ý tưởng mới mở ra.",
     "brew": "Filter / pour-over · Americano",
-    "image": "/products/labels/evening-wind-250.png",
+    "image": "/products/labels/evening-wind-250-20261128.png",
     "labels": {
-      "250": "/products/labels/evening-wind-250.png",
-      "500": "/products/labels/evening-wind-500.png"
+      "250": "/products/labels/evening-wind-250-20261128.png",
+      "500": "/products/labels/evening-wind-500-20261128.png"
     },
     "prices": {
       "250": 93000,
@@ -40,10 +40,10 @@ export const products: Product[] = [
     "notes": "Hương cacao và hạt rang hòa quyện trên nền vị tròn, cân bằng giữa hương thơm và độ đậm.",
     "description": "Dòng chảy quen thuộc cho mỗi khởi đầu. Êm, tròn vị và hài hòa khi thêm sữa, Signature Flow mang đến một gu cà phê để gắn bó mỗi ngày.",
     "brew": "Espresso · Americano · Latte",
-    "image": "/products/labels/signature-flow-250.png",
+    "image": "/products/labels/signature-flow-250-20261128.png",
     "labels": {
-      "250": "/products/labels/signature-flow-250.png",
-      "500": "/products/labels/signature-flow-500.png"
+      "250": "/products/labels/signature-flow-250-20261128.png",
+      "500": "/products/labels/signature-flow-500-20261128.png"
     },
     "prices": {
       "250": 80000,
@@ -62,10 +62,10 @@ export const products: Product[] = [
     "notes": "Vị đắng nhẹ hòa trong nền cà phê rõ nét, để lại hậu vị cân bằng ngay cả khi thưởng thức với đá.",
     "description": "Đón ngày mới bằng một cảm giác sảng khoái. Morning Light giữ nét thanh nhẹ cùng nền vị vừa đủ rõ; thêm chút đá để khoảnh khắc bắt đầu thêm tươi mới.",
     "brew": "Cold brew · Americano đá",
-    "image": "/products/labels/morning-light-250.png",
+    "image": "/products/labels/morning-light-250-20261128.png",
     "labels": {
-      "250": "/products/labels/morning-light-250.png",
-      "500": "/products/labels/morning-light-500.png"
+      "250": "/products/labels/morning-light-250-20261128.png",
+      "500": "/products/labels/morning-light-500-20261128.png"
     },
     "prices": {
       "250": 87000,
@@ -84,10 +84,10 @@ export const products: Product[] = [
     "notes": "Nền cacao đi cùng thân vị tròn đầy, giữ hương thơm rõ nét và kết lại bằng vị đắng cân bằng.",
     "description": "Một nghi thức nhỏ trước khi bắt đầu điều bạn muốn dành tâm trí. Deep Work đậm đà, có gu và thêm phần tròn vị khi kết hợp cùng sữa tươi, để bạn biến tấu theo cách riêng.",
     "brew": "Espresso · Americano đậm · Latte",
-    "image": "/products/labels/deep-work-250.png",
+    "image": "/products/labels/deep-work-250-20261128.png",
     "labels": {
-      "250": "/products/labels/deep-work-250.png",
-      "500": "/products/labels/deep-work-500.png"
+      "250": "/products/labels/deep-work-250-20261128.png",
+      "500": "/products/labels/deep-work-500-20261128.png"
     },
     "prices": {
       "250": 75000,
@@ -106,10 +106,10 @@ export const products: Product[] = [
     "notes": "Thân vị đầy, đắng rõ, kết lại bằng hậu vị sạch và dễ chịu. Nền cà phê đậm đà nổi bật qua vị béo ngọt của sữa và kem.",
     "description": "Dành cho người yêu gu cà phê Việt đậm rõ. Mạnh mẽ trong hương vị, Power Focus giữ chất cà phê làm điểm nhấn xuyên suốt từng ngụm.",
     "brew": "Phin sữa đá · Cà phê muối",
-    "image": "/products/labels/power-focus-250.png",
+    "image": "/products/labels/power-focus-250-20261128.png",
     "labels": {
-      "250": "/products/labels/power-focus-250.png",
-      "500": "/products/labels/power-focus-500.png"
+      "250": "/products/labels/power-focus-250-20261128.png",
+      "500": "/products/labels/power-focus-500-20261128.png"
     },
     "prices": {
       "250": 69000,
