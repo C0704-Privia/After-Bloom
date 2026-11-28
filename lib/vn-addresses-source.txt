@@ -1,0 +1,2 @@
+Source: https://provinces.open-api.vn/api/v2/?depth=2
+Retrieved: 2026-11-28. 34 provinces; two-level province/ward catalogue. Static snapshot; review when administrative units change. No customer information is sent to this service.
