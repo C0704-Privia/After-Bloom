@@ -1567,3 +1567,12 @@ html { scroll-padding-top: 164px; }
 
 /* Manrope brand typography, shared desktop/mobile. */
 .brand-live-tagline { font-family:var(--font-manrope),sans-serif; font-weight:400; }
+
+.payment-guide { max-width:1100px; margin-inline:auto; }
+.payment-steps { display:grid; grid-template-columns:minmax(0,1fr) 48px minmax(0,1fr); gap:20px; align-items:center; }
+.payment-step { min-width:0; }
+.payment-step h2 { font-size:clamp(23px,2.4vw,30px); margin:12px 0; }
+.payment-step p:not(.eyebrow) { margin:12px 0 20px; }
+.payment-step .button { width:100%; }
+.payment-step-arrow { font-size:40px; text-align:center; color:var(--brand); }
+@media(max-width:700px) { .payment-steps { grid-template-columns:1fr; gap:14px; } .payment-step-arrow { transform:rotate(90deg); line-height:1; } }
